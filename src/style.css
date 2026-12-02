@@ -1,0 +1,183 @@
+/* url(style.css) */
+@import "./styles/fonts.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --toastify-font-family: "YekanBakh", system-ui, sans-serif;
+}
+
+html,
+body {
+  font-family: "YekanBakh", sans-serif;
+  font-weight: 400;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "YekanBakh", sans-serif;
+    font-weight: 700;
+  }
+}
+
+/* =========================
+   PageTop Button Utilities
+   ========================= */
+
+@layer components {
+
+  /* دکمه آیکون‌دار (مربع کوچک) — برای Export/Download */
+.btn-icon {
+  @apply w-9 h-9 flex items-center justify-center rounded-xl bg-white border border-gray-200
+         text-gray-500 shadow-md
+         hover:bg-gray-50 transition-colors duration-150
+         cursor-pointer;
+}
+
+  /* دکمه ثانویه — خاکستری با border */
+
+.btn-secondary {
+  @apply flex items-center gap-1.5 px-4 py-2
+         rounded-xl bg-white border border-gray-200
+         text-gray-700 text-sm font-medium shadow-md   /* shadow-sm → shadow-md */
+         hover:bg-gray-50 transition-colors duration-150
+         cursor-pointer;
+}
+
+  /* دکمه اصلی CTA — زرد */
+  .btn-primary {
+    @apply flex items-center gap-1.5 px-4 py-2
+           rounded-xl bg-amber-400
+           text-gray-900 text-sm font-semibold shadow-sm
+           hover:bg-amber-500 transition-colors duration-150
+           cursor-pointer;
+  }
+}
+
+/* =========================
+   Toastify Custom Styles
+   ========================= */
+
+.Toastify__toast-container {
+  font-family: "YekanBakh", system-ui, sans-serif;
+}
+
+.Toastify__toast {
+  position: relative;
+  direction: rtl;
+  text-align: right;
+  font-family: "YekanBakh", system-ui, sans-serif !important;
+  background: #ffffff !important;
+  color: #5b4300 !important;
+  border: 1px solid #ffe8b2;
+  border-right: 5px solid #f9c341;
+  border-radius: 14px;
+  box-shadow: 0 10px 45px rgba(31, 41, 55, 0.08);
+  min-height: 56px;
+  margin-bottom: 12px;
+}
+
+.Toastify__toast-body {
+  direction: rtl;
+  text-align: right;
+  font-family: "YekanBakh", system-ui, sans-serif !important;
+  margin: 0;
+  padding: 6px;
+  padding-left: 28px;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.Toastify__toast-icon {
+  margin-inline-end: 10px !important;
+  margin-inline-start: 0 !important;
+}
+
+.Toastify__close-button {
+  position: absolute !important;
+  top: 10px !important;
+  left: 10px !important;
+  right: auto !important;
+  color: #8b6b10 !important;
+  opacity: 0.8 !important;
+  width: 20px;
+  height: 20px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  background: transparent !important;
+  border: none;
+  box-shadow: none;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1 !important;
+  background: transparent !important;
+}
+
+.Toastify__close-button svg {
+  width: 14px;
+  height: 14px;
+}
+
+.Toastify__progress-bar {
+  background: #f9c341 !important;
+}
+
+/* success */
+.Toastify__toast--success {
+  background: #ffffff !important;
+  color: #166534 !important;
+  border: 1px solid #bbf7d0 !important;
+  border-right: 5px solid #22c55e !important;
+}
+
+.Toastify__toast--success .Toastify__progress-bar {
+  background: #22c55e !important;
+}
+
+/* error */
+.Toastify__toast--error {
+  background: #ffffff !important;
+  color: #b91c1c !important;
+  border: 1px solid #fecaca !important;
+  border-right: 5px solid #ef4444 !important;
+}
+
+.Toastify__toast--error .Toastify__progress-bar {
+  background: #ef4444 !important;
+}
+
+/* warning */
+.Toastify__toast--warning {
+  background: #ffffff !important;
+  color: #9a3412 !important;
+  border: 1px solid #fed7aa !important;
+  border-right: 5px solid #f9c341 !important;
+}
+
+.Toastify__toast--warning .Toastify__progress-bar {
+  background: #f2a51a !important;
+}
+
+/* info */
+.Toastify__toast--info {
+  background: #ffffff !important;
+  color: #0f766e !important;
+  border: 1px solid #a5f3fc !important;
+  border-right: 5px solid #26c7f0 !important;
+}
+
+.Toastify__toast--info .Toastify__progress-bar {
+  background: #26c7f0 !important;
+}
